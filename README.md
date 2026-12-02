@@ -1,5 +1,5 @@
 
-# Hey, I'm Mehrshad 👋
+# Hey, I'm Mehrshad 
 
 I'm a Computer Science student at Michigan State University, concentrating in Artificial Intelligence, with minors in Data Science and Computational Mathematics, Science, and Engineering.
 
