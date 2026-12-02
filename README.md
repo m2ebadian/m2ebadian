@@ -12,13 +12,13 @@ I'm interested in building practical software at the intersection of full-stack 
 - Building secure, scalable, and dependable systems
 
 ### 🛠️ Tech Stack
-**Languages:** Python, TypeScript, JavaScript, SQL, C/C++
+**Languages:** Python, TypeScript, JavaScript, SQL, C/C++, C#
 
-**Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
+**Frontend:** React, Next.js, Angular, HTML, CSS, Tailwind CSS
 
-**Backend:** FastAPI, REST APIs, PostgreSQL
+**Backend:** FastAPI, REST APIs, PostgreSQL, ASP.NET, MySQL
 
-**AI/ML:** scikit-learn, LangGraph, LLM Applications
+**AI/ML:** scikit-learn, LangGraph, LLM Applications, MCP
 
 **Tools:** Git, GitHub, Docker
 
@@ -26,7 +26,6 @@ I'm interested in building practical software at the intersection of full-stack 
 
 **[Perturvia](https://github.com/m2ebadian/Perturvia)**
 
-Building a platform focused on improving the reliability, security, and observability of AI agents and MCP-based systems.
 
 ### 📫 Connect
 - Portfolio: https://mehrshadbagherebadian.dev/
